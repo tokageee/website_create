@@ -1,0 +1,912 @@
+{
+  "uid": "800035322",
+  "nickname": "トカゲ",
+  "level": 70,
+  "region": "Asia Server",
+  "headIcon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ecb8ad67a532e0d791f1fef1d52c2802.png",
+  "stats": {
+    "activeDays": 943,
+    "characters": 67,
+    "achievements": 825,
+    "chests": 1323,
+    "abyss": "虚事、理を成す・4"
+  },
+  "characters": [
+    {
+      "id": 8008,
+      "name": "開拓者",
+      "level": 80,
+      "element": "ice",
+      "rarity": 5,
+      "rank": 6,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f5cfffb3abbaa78dac1d0f9a398226ba.png",
+      "lightCone": {
+        "name": "ピンク色の明日へ",
+        "level": 80,
+        "rank": 5,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c3f19332972e8e84873ae6dd38c00ee2.png"
+      }
+    },
+    {
+      "id": 1405,
+      "name": "アナイクス",
+      "level": 80,
+      "element": "wind",
+      "rarity": 5,
+      "rank": 6,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fcaa1665d421ee95eea0497f28c2c65b.png",
+      "lightCone": {
+        "name": "触れてはならぬ領域へ",
+        "level": 80,
+        "rank": 1,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/66a21b5d0c12d6aa44d645039ad1bf58.png"
+      }
+    },
+    {
+      "id": 1003,
+      "name": "姫子",
+      "level": 80,
+      "element": "fire",
+      "rarity": 5,
+      "rank": 3,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/bea95abed493363f089484492e1f43ab.png",
+      "lightCone": null
+    },
+    {
+      "id": 1415,
+      "name": "キュレネ",
+      "level": 80,
+      "element": "ice",
+      "rarity": 5,
+      "rank": 2,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e251cbaedd7380820fdf6e29f6d9cb0a.png",
+      "lightCone": {
+        "name": "愛はいま永遠に",
+        "level": 80,
+        "rank": 1,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5474ae30645d6c1edbfe18647428d3b1.png"
+      }
+    },
+    {
+      "id": 1213,
+      "name": "丹恒・飲月",
+      "level": 80,
+      "element": "imaginary",
+      "rarity": 5,
+      "rank": 2,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7d80986246f00f89f2a2407f5da4be04.png",
+      "lightCone": {
+        "name": "陽光より輝くもの",
+        "level": 80,
+        "rank": 1,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/23e12d71d0f1c60956189af9292dae6c.png"
+      }
+    },
+    {
+      "id": 1205,
+      "name": "刃",
+      "level": 80,
+      "element": "wind",
+      "rarity": 5,
+      "rank": 2,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d9c53996cf478a5bbe994b76ac5ed222.png",
+      "lightCone": {
+        "name": "着かない彼岸",
+        "level": 80,
+        "rank": 1,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b743e906ebb277c4090ef70238a461a9.png"
+      }
+    },
+    {
+      "id": 1004,
+      "name": "ヴェルト",
+      "level": 80,
+      "element": "imaginary",
+      "rarity": 5,
+      "rank": 2,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f6c6166bee0dbb0c1ceb08e8e80c4f79.png",
+      "lightCone": {
+        "name": "初めてのクエストの前に",
+        "level": 80,
+        "rank": 5,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cef5f8c816943090a994c185d5594812.png"
+      }
+    },
+    {
+      "id": 1509,
+      "name": "ギルガメッシュ",
+      "level": 80,
+      "element": "lightning",
+      "rarity": 5,
+      "rank": 1,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/478d0c98d516a5351ecd77fe47a4f143.png",
+      "lightCone": {
+        "name": "在るがままの我",
+        "level": 80,
+        "rank": 1,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/77ffb88b99b5a879e7542468699e6a80.png"
+      }
+    },
+    {
+      "id": 1313,
+      "name": "サンデー",
+      "level": 80,
+      "element": "imaginary",
+      "rarity": 5,
+      "rank": 1,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24975cc631bf1f170fe6382d47324cc7.png",
+      "lightCone": {
+        "name": "大地より天を目指して",
+        "level": 80,
+        "rank": 1,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2455da22fae7c6faaaf4ba5f7799d2ad.png"
+      }
+    },
+    {
+      "id": 1306,
+      "name": "花火",
+      "level": 80,
+      "element": "quantum",
+      "rarity": 5,
+      "rank": 1,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2ea8895c72a13a9c9869316f39adb82a.png",
+      "lightCone": {
+        "name": "ダンス！ダンス！ダンス！",
+        "level": 80,
+        "rank": 5,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/63d3022d3295bba7b7bd771954c33590.png"
+      }
+    },
+    {
+      "id": 1217,
+      "name": "フォフォ",
+      "level": 80,
+      "element": "wind",
+      "rarity": 5,
+      "rank": 1,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1c8a30abb7eb57db444267f6ad67f8ae.png",
+      "lightCone": {
+        "name": "驚魂の夜",
+        "level": 80,
+        "rank": 1,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/48ae83f36358f164ed55ad0e94e0d080.png"
+      }
+    },
+    {
+      "id": 1208,
+      "name": "符玄",
+      "level": 80,
+      "element": "quantum",
+      "rarity": 5,
+      "rank": 1,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f11f74d25e7c8dcc95d60f91007c2b47.png",
+      "lightCone": {
+        "name": "ランドゥーの選択",
+        "level": 70,
+        "rank": 5,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/183815672d35a01b91736cd57f3b48ae.png"
+      }
+    },
+    {
+      "id": 1006,
+      "name": "銀狼",
+      "level": 80,
+      "element": "quantum",
+      "rarity": 5,
+      "rank": 1,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1a61dcc9634f8d126bf74b8fcf66d9a7.png",
+      "lightCone": null
+    },
+    {
+      "id": 1513,
+      "name": "アベンチュリン・波と戯れる夏",
+      "level": 80,
+      "element": "quantum",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cd588bbe08baca8b793787a36e76302e.png",
+      "lightCone": {
+        "name": "銀河シティへようこそ",
+        "level": 80,
+        "rank": 1,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4fcda005a458a2f69712f2567caf09c5.png"
+      }
+    },
+    {
+      "id": 1512,
+      "name": "ロビン・夏空の歌",
+      "level": 80,
+      "element": "wind",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2b8497b39c8e5f0e5a8ee56b30edfd81.png",
+      "lightCone": {
+        "name": "尽きぬ追憶",
+        "level": 80,
+        "rank": 5,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4e82be4e5e0ef40225bff7c049c716ff.png"
+      }
+    },
+    {
+      "id": 1511,
+      "name": "星神★アッハ",
+      "level": 80,
+      "element": "quantum",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9992dd2ff280e580fe05729d34279568.png",
+      "lightCone": {
+        "name": "はじめの「アッハ」が響く時",
+        "level": 80,
+        "rank": 1,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/51fdfae17038d54f46df6b6b15c4aa9c.png"
+      }
+    },
+    {
+      "id": 1507,
+      "name": "千冶・刃",
+      "level": 80,
+      "element": "fire",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1724dd482df509e8c57826ab6fda0cbd.png",
+      "lightCone": {
+        "name": "終わりなき舞踏",
+        "level": 80,
+        "rank": 5,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1870f074f8adc33c5a7186295ad212ae.png"
+      }
+    },
+    {
+      "id": 1506,
+      "name": "銀狼LV.999",
+      "level": 80,
+      "element": "imaginary",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7382a178049ca251557d5f7472f74022.png",
+      "lightCone": {
+        "name": "今日は好運",
+        "level": 80,
+        "rank": 5,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6d380dbada12607ee06330f627399111.png"
+      }
+    },
+    {
+      "id": 1504,
+      "name": "不死途",
+      "level": 80,
+      "element": "lightning",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/34a893d990f0ddf4567d6fcd10777102.png",
+      "lightCone": {
+        "name": "悩んで笑って",
+        "level": 80,
+        "rank": 1,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f3799bc2e84015188d3c3ac74272ac1d.png"
+      }
+    },
+    {
+      "id": 1503,
+      "name": "パール",
+      "level": 80,
+      "element": "ice",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e4f4f43ce84bb003020fc10617ac0ad7.png",
+      "lightCone": {
+        "name": "タケタケ冒険記",
+        "level": 80,
+        "rank": 5,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4522fdc26c67d73f1a0b689e209c77e2.png"
+      }
+    },
+    {
+      "id": 1502,
+      "name": "爻光",
+      "level": 80,
+      "element": "physical",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ce359035d4cdd393cf993f04b4941a5d.png",
+      "lightCone": {
+        "name": "タケタケ冒険記",
+        "level": 60,
+        "rank": 5,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4522fdc26c67d73f1a0b689e209c77e2.png"
+      }
+    },
+    {
+      "id": 1414,
+      "name": "丹恒・騰荒",
+      "level": 80,
+      "element": "physical",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2c9600b365645aa69b58d991fb3e31e4.png",
+      "lightCone": {
+        "name": "世界の名を以て",
+        "level": 80,
+        "rank": 1,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8ef39febd954c52a87c54ec944c82d9a.png"
+      }
+    },
+    {
+      "id": 1412,
+      "name": "ケリュドラ",
+      "level": 80,
+      "element": "wind",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/003ee3bf807e38c3ca56ce456ed3f84f.png",
+      "lightCone": {
+        "name": "黄金の血で刻む時代",
+        "level": 80,
+        "rank": 1,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b568a7659490300b4aadbb5fabeb7869.png"
+      }
+    },
+    {
+      "id": 1410,
+      "name": "セイレンス",
+      "level": 80,
+      "element": "physical",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9ab391bfb1b971f5fc21ec279f69f776.png",
+      "lightCone": {
+        "name": "海の歌は何がため",
+        "level": 80,
+        "rank": 1,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1e89ef467c0c0b1b5e65c14e9484d43e.png"
+      }
+    },
+    {
+      "id": 1409,
+      "name": "ヒアンシー",
+      "level": 80,
+      "element": "wind",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ca21363b272d3e84f84acfce33f1ec63.png",
+      "lightCone": {
+        "name": "空の虹が消えぬように",
+        "level": 80,
+        "rank": 1,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/842029ecc5789f7cb4225593d5c72194.png"
+      }
+    },
+    {
+      "id": 1407,
+      "name": "キャストリス",
+      "level": 80,
+      "element": "quantum",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b7dea9c2b8349691fa59112ce2d8afed.png",
+      "lightCone": {
+        "name": "永訣よ美しくあれ",
+        "level": 80,
+        "rank": 1,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1bfe56d6738d0394a91558c3af44d80e.png"
+      }
+    },
+    {
+      "id": 1403,
+      "name": "トリビー",
+      "level": 80,
+      "element": "quantum",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/34a81933a8e6db112e0bd9be178296d2.png",
+      "lightCone": {
+        "name": "だが戦争は終わらない",
+        "level": 80,
+        "rank": 1,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fc03addb94d59dd39413c7895f001022.png"
+      }
+    },
+    {
+      "id": 1401,
+      "name": "マダム・ヘルタ",
+      "level": 80,
+      "element": "ice",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/17c78c4edd1f00f496a52fb6ff02fa7c.png",
+      "lightCone": {
+        "name": "生命、焼滅すべし",
+        "level": 80,
+        "rank": 1,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5561f54a1c3acbb520ce074525feac7c.png"
+      }
+    },
+    {
+      "id": 1314,
+      "name": "ジェイド",
+      "level": 80,
+      "element": "quantum",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/0b74062e805f00b4a9f332de8fd69846.png",
+      "lightCone": {
+        "name": "今日も平和な一日",
+        "level": 80,
+        "rank": 5,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fca14c5c208e0281d4c061ef4612cf76.png"
+      }
+    },
+    {
+      "id": 1308,
+      "name": "黄泉",
+      "level": 80,
+      "element": "lightning",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c071bbe4c455985e206fa702b6a56723.png",
+      "lightCone": {
+        "name": "流れ逝く岸を歩いて",
+        "level": 80,
+        "rank": 1,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d8174bc61c339e3283d6d313144cc2cf.png"
+      }
+    },
+    {
+      "id": 1305,
+      "name": "Dr.レイシオ",
+      "level": 80,
+      "element": "imaginary",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2dd52809d3158e082b025f512c96201d.png",
+      "lightCone": {
+        "name": "泥の如き眠り",
+        "level": 40,
+        "rank": 1,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/449ccaee22afa2ddcf378af8a7b0b044.png"
+      }
+    },
+    {
+      "id": 1304,
+      "name": "アベンチュリン",
+      "level": 80,
+      "element": "imaginary",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3ddfb3802833e9faabf198401273b521.png",
+      "lightCone": {
+        "name": "勝利の刹那",
+        "level": 80,
+        "rank": 2,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b8c3ce0b876e7acfa8e1f812a7f53240.png"
+      }
+    },
+    {
+      "id": 1303,
+      "name": "ルアン・メェイ",
+      "level": 80,
+      "element": "ice",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://fastcdn.hoyoverse.com/static-resource-v2/2026/01/22/051b502dfdf55fef9ae6a8923c659a81_7714960152695640741.png",
+      "lightCone": {
+        "name": "記憶の中の姿",
+        "level": 70,
+        "rank": 5,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a5e7332dda11ca0972c6182d0f435159.png"
+      }
+    },
+    {
+      "id": 1225,
+      "name": "帰忘の流離人",
+      "level": 80,
+      "element": "fire",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f3cc41cc957b98d858a3a706205ac5e.png",
+      "lightCone": null
+    },
+    {
+      "id": 1222,
+      "name": "霊砂",
+      "level": 80,
+      "element": "fire",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/646d644dc226152a87aee24eb3b7fc17.png",
+      "lightCone": {
+        "name": "手術後の会話",
+        "level": 70,
+        "rank": 5,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/78376dc42d1103e6425afaa9a2506efc.png"
+      }
+    },
+    {
+      "id": 1212,
+      "name": "鏡流",
+      "level": 80,
+      "element": "ice",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d97e43268e8f78589c7f58ba0a51f01d.png",
+      "lightCone": {
+        "name": "忍事録・音律狩猟",
+        "level": 70,
+        "rank": 5,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fd6b6db5f4458665a875f92194921b35.png"
+      }
+    },
+    {
+      "id": 1015,
+      "name": "アーチャー",
+      "level": 80,
+      "element": "quantum",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/bbccf29264c7f97d1e9af0bc5d92856a.png",
+      "lightCone": {
+        "name": "理想を焼く奈落で",
+        "level": 80,
+        "rank": 1,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fec1e1357ae243d7fa93fcd4ecd2742b.png"
+      }
+    },
+    {
+      "id": 1014,
+      "name": "セイバー",
+      "level": 80,
+      "element": "wind",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b5490082dd82024dc2194a8982f5e8e9.png",
+      "lightCone": {
+        "name": "報われぬ戴冠",
+        "level": 80,
+        "rank": 1,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b18a1bdea9a3f61ca5c7c5939f3cffe5.png"
+      }
+    },
+    {
+      "id": 1005,
+      "name": "カフカ",
+      "level": 80,
+      "element": "lightning",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/eb1a84778a80b5481a1928603302983b.png",
+      "lightCone": {
+        "name": "降りやまぬ雨",
+        "level": 80,
+        "rank": 1,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/74fca690cabfa4568c8b9a9712414698.png"
+      }
+    },
+    {
+      "id": 1209,
+      "name": "彦卿",
+      "level": 40,
+      "element": "ice",
+      "rarity": 5,
+      "rank": 1,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/019fb57ceba761c3a34f6dabd542b2e5.png",
+      "lightCone": null
+    },
+    {
+      "id": 1302,
+      "name": "アルジェンティ",
+      "level": 40,
+      "element": "physical",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d4d3ce3555fd3faa30abcf4e5c383c83.png",
+      "lightCone": null
+    },
+    {
+      "id": 1107,
+      "name": "クラーラ",
+      "level": 20,
+      "element": "physical",
+      "rarity": 5,
+      "rank": 3,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/0b0445103936f4f6cc546f280197b9ab.png",
+      "lightCone": {
+        "name": "青空の下で",
+        "level": 70,
+        "rank": 4,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ba1af1e346db39462c965b77def96cf3.png"
+      }
+    },
+    {
+      "id": 1101,
+      "name": "ブローニャ",
+      "level": 20,
+      "element": "wind",
+      "rarity": 5,
+      "rank": 1,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f0f6008da9ec80e4214f0d18a913ef5a.png",
+      "lightCone": null
+    },
+    {
+      "id": 1104,
+      "name": "ジェパード",
+      "level": 20,
+      "element": "ice",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/165c06362a549d8b358d15ca969c2232.png",
+      "lightCone": null
+    },
+    {
+      "id": 1102,
+      "name": "ゼーレ",
+      "level": 20,
+      "element": "quantum",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d70475613d6bebecc495518b5a9a37fd.png",
+      "lightCone": null
+    },
+    {
+      "id": 1301,
+      "name": "ギャラガー",
+      "level": 80,
+      "element": "fire",
+      "rarity": 4,
+      "rank": 6,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b9056e673d5cb77d2ea5a9bd659c37d9.png",
+      "lightCone": {
+        "name": "何が真か",
+        "level": 80,
+        "rank": 5,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8ccf16af8ff1c0a12e2a58f71be3de2c.png"
+      }
+    },
+    {
+      "id": 1013,
+      "name": "ヘルタ",
+      "level": 80,
+      "element": "ice",
+      "rarity": 4,
+      "rank": 6,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/911f83e903ff767d7fd03c2c1272c794.png",
+      "lightCone": {
+        "name": "天才たちの休息",
+        "level": 70,
+        "rank": 5,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8227ee547efa3bf425607d798bbcb343.png"
+      }
+    },
+    {
+      "id": 1106,
+      "name": "ペラ",
+      "level": 70,
+      "element": "ice",
+      "rarity": 4,
+      "rank": 6,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/84905d87444d6ff4eb55e03b61817f24.png",
+      "lightCone": null
+    },
+    {
+      "id": 1202,
+      "name": "停雲",
+      "level": 60,
+      "element": "lightning",
+      "rarity": 4,
+      "rank": 6,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/aa18ef1f9aa3de9cfd6e2e54ff19a095.png",
+      "lightCone": {
+        "name": "美しき華よ今咲かん",
+        "level": 70,
+        "rank": 5,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fbcb887af4139765e136263270173258.png"
+      }
+    },
+    {
+      "id": 1110,
+      "name": "リンクス",
+      "level": 50,
+      "element": "quantum",
+      "rarity": 4,
+      "rank": 6,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2efc0db0be97c359b0b0d23d949766f9.png",
+      "lightCone": null
+    },
+    {
+      "id": 1215,
+      "name": "寒鴉",
+      "level": 40,
+      "element": "physical",
+      "rarity": 4,
+      "rank": 6,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ad6046b107fae4fa04f7f24a45d89b99.png",
+      "lightCone": null
+    },
+    {
+      "id": 1201,
+      "name": "青雀",
+      "level": 40,
+      "element": "quantum",
+      "rarity": 4,
+      "rank": 6,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7ad5b7132372e1524a28e054a1eb1924.png",
+      "lightCone": {
+        "name": "絶え間ない演算",
+        "level": 70,
+        "rank": 5,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/743c846bb03d4c7ebf70f79941e3b5cb.png"
+      }
+    },
+    {
+      "id": 1105,
+      "name": "ナターシャ",
+      "level": 40,
+      "element": "physical",
+      "rarity": 4,
+      "rank": 6,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f5ee8fdeb5ff12212ea55296cb185fbf.png",
+      "lightCone": {
+        "name": "等価交換",
+        "level": 30,
+        "rank": 2,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7217a5edd56e25c4eadaa202f727c31c.png"
+      }
+    },
+    {
+      "id": 1002,
+      "name": "丹恒",
+      "level": 29,
+      "element": "wind",
+      "rarity": 4,
+      "rank": 6,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d8e58f3478e9dc270ec1c736b7654936.png",
+      "lightCone": {
+        "name": "離弦",
+        "level": 1,
+        "rank": 1,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c0a4b824b3b3ee17985210cbb9a4a52a.png"
+      }
+    },
+    {
+      "id": 1207,
+      "name": "御空",
+      "level": 27,
+      "element": "imaginary",
+      "rarity": 4,
+      "rank": 6,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/546aebfc360499f178c3be1a8399906f.png",
+      "lightCone": null
+    },
+    {
+      "id": 1312,
+      "name": "ミーシャ",
+      "level": 20,
+      "element": "ice",
+      "rarity": 4,
+      "rank": 6,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2261a8417390805c71298081e13710c4.png",
+      "lightCone": null
+    },
+    {
+      "id": 1223,
+      "name": "モゼ",
+      "level": 20,
+      "element": "lightning",
+      "rarity": 4,
+      "rank": 6,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/afb5bd6ca1c467bea7ff8196f2b9a1b5.png",
+      "lightCone": null
+    },
+    {
+      "id": 1214,
+      "name": "雪衣",
+      "level": 20,
+      "element": "quantum",
+      "rarity": 4,
+      "rank": 6,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fbb4031c686dba9af5439c161971ba65.png",
+      "lightCone": null
+    },
+    {
+      "id": 1210,
+      "name": "桂乃芬",
+      "level": 20,
+      "element": "fire",
+      "rarity": 4,
+      "rank": 6,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2666e6b66694bd6b5e066b3bb5894ded.png",
+      "lightCone": null
+    },
+    {
+      "id": 1206,
+      "name": "素裳",
+      "level": 20,
+      "element": "physical",
+      "rarity": 4,
+      "rank": 6,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/0544a8740e3a4c8d41020b61d2169dec.png",
+      "lightCone": null
+    },
+    {
+      "id": 1109,
+      "name": "フック",
+      "level": 20,
+      "element": "fire",
+      "rarity": 4,
+      "rank": 6,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8dd97aebd3840265e72ec3606f5cf26f.png",
+      "lightCone": null
+    },
+    {
+      "id": 1108,
+      "name": "サンポ",
+      "level": 20,
+      "element": "wind",
+      "rarity": 4,
+      "rank": 6,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d882f3ddd6679fe66035379172359c83.png",
+      "lightCone": null
+    },
+    {
+      "id": 1103,
+      "name": "セーバル",
+      "level": 20,
+      "element": "lightning",
+      "rarity": 4,
+      "rank": 6,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d703e134b6847325ef60a04deed4c732.png",
+      "lightCone": {
+        "name": "アーカイブ",
+        "level": 1,
+        "rank": 1,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ac37d2be3325aae814e8260ff08d831a.png"
+      }
+    },
+    {
+      "id": 1009,
+      "name": "アスター",
+      "level": 20,
+      "element": "fire",
+      "rarity": 4,
+      "rank": 6,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7e043e000cc3fc42316552232123d7f8.png",
+      "lightCone": null
+    },
+    {
+      "id": 1008,
+      "name": "アーラン",
+      "level": 20,
+      "element": "lightning",
+      "rarity": 4,
+      "rank": 6,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/0ba8ce660f8e653e02cacb67f3114aea.png",
+      "lightCone": null
+    },
+    {
+      "id": 1001,
+      "name": "三月なのか",
+      "level": 20,
+      "element": "ice",
+      "rarity": 4,
+      "rank": 6,
+      "icon": "https://fastcdn.hoyoverse.com/static-resource-v2/2025/02/11/5506dfa193835762756db31a5fae42f1_3523412996883091210.png",
+      "lightCone": {
+        "name": "新天地",
+        "level": 1,
+        "rank": 1,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/58cb98807a6159d073a08a00e1db5274.png"
+      }
+    },
+    {
+      "id": 1111,
+      "name": "ルカ",
+      "level": 20,
+      "element": "physical",
+      "rarity": 4,
+      "rank": 5,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ecd84969ffe5cb19ae71a715b1f5618c.png",
+      "lightCone": null
+    }
+  ],
+  "updatedAt": "2026-12-05T06:41:55.680Z"
+}
