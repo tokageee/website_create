@@ -190,7 +190,7 @@ nav li a {
 
 .character strong {
     display: block;
-    transform: translateX(-15px);
+    margin: 10px 0 6px; /* 光円錐の名前 (.card-item h2) と同じ余白 */
 }
 
 .character-description {
