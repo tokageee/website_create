@@ -416,3 +416,132 @@ nav li a {
         gap: 10px;
     }
 }
+
+/* =========================
+   戦績 (HoYoLAB から自動取得)
+========================= */
+.record-box {
+    margin: 40px 0;
+    padding: 30px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+.record-profile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    text-align: left;
+}
+
+.record-profile h2 {
+    margin: 0;
+}
+
+.record-head {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 3px solid pink;
+}
+
+.record-meta {
+    margin: 5px 0 0;
+    color: #666;
+}
+
+.record-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.record-stat {
+    padding: 10px;
+    color: white;
+    background-color: pink;
+    border-bottom: 3px solid rgb(65, 65, 65);
+    border-right: 3px solid rgb(65, 65, 65);
+    border-radius: 5px;
+}
+
+.record-stat strong {
+    display: block;
+    font-size: 24px;
+}
+
+.record-stat span {
+    font-size: 13px;
+}
+
+.record-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 15px;
+}
+
+.record-chara {
+    position: relative;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-top: 5px solid #b59ad6; /* ★4 */
+    border-radius: 12px;
+    background-color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.record-chara.rarity-5 {
+    border-top-color: #e6b85c; /* ★5 */
+}
+
+.record-chara:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+
+.record-chara img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.record-chara strong {
+    display: block;
+    font-size: 14px;
+}
+
+.record-chara p {
+    margin: 3px 0 0;
+    font-size: 12px;
+}
+
+.record-chara .record-lc {
+    color: #888;
+}
+
+.record-rank {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    padding: 1px 6px;
+    font-size: 12px;
+    color: white;
+    background-color: rgb(65, 65, 65);
+    border-radius: 8px;
+}
+
+.record-updated {
+    margin-top: 20px;
+    color: #999;
+}
+
+@media screen and (max-width:768px) {
+    .record-box { padding: 15px; }
+    .record-profile { flex-direction: column; text-align: center; }
+    .record-grid { grid-template-columns: repeat(auto-fill, minmax(95px, 1fr)); }
+}

@@ -2,8 +2,11 @@ name: Update Honkai Star Rail Data
 
 on:
   schedule:
-    - cron: '0 * * * *'
-  workflow_dispatch:
+    - cron: '0 */6 * * *' # 6時間ごと
+  workflow_dispatch: # Actions画面から手動実行もできる
+
+permissions:
+  contents: write
 
 jobs:
   update-data:
@@ -11,26 +14,24 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       - name: Set up Node.js
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '24'
 
-      - name: Install dependencies
-        run: npm install
-
-      - name: Run update script
+      - name: Fetch record from HoYoLAB
         env:
-          HOYO_LTOKEN: ${{ secrets.HOYO_LTOKEN }}
-          HOYO_LTUID: ${{ secrets.HOYO_LTUID }}
           HOYO_UID: ${{ secrets.HOYO_UID }}
+          HOYO_LTUID: ${{ secrets.HOYO_LTUID }}
+          HOYO_LTOKEN: ${{ secrets.HOYO_LTOKEN }}
+          HOYO_LTMID: ${{ secrets.HOYO_LTMID }}
         run: node update_data.js
 
       - name: Commit and Push changes
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add index.html
+          git add data/hsr.json
           git diff --cached --quiet || (git commit -m "Auto-update Star Rail stats" && git push)
