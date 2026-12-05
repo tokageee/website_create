@@ -545,3 +545,42 @@ nav li a {
     .record-profile { flex-direction: column; text-align: center; }
     .record-grid { grid-template-columns: repeat(auto-fill, minmax(95px, 1fr)); }
 }
+
+/* 戦績: UID入力欄 (キャラ検索と同じ見た目) */
+.record-search {
+    margin-bottom: 30px;
+    padding-bottom: 25px;
+    border-bottom: 2px dashed pink;
+}
+
+#uidInput {
+    width: 60%;
+    max-width: 400px;
+    padding: 12px 16px;
+    font-size: 16px;
+    border: 2px solid pink;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+#uidInput:focus {
+    border-color: rgb(65, 65, 65);
+}
+
+.search-buttons .sub-btn {
+    background-color: #f1f1f1;
+    color: #333;
+    border-color: #ccc;
+}
+
+.search-buttons .sub-btn:hover {
+    background-color: #e2e2e2;
+}
+
+.record-error {
+    color: white;
+    background-color: gray;
+    padding: 10px;
+    border-radius: 5px;
+}

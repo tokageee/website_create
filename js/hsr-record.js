@@ -73,19 +73,55 @@ function renderRecord(root, d) {
     root.append(el('p', 'small-text record-updated', `最終更新: ${updated} (HoYoLABより自動取得)`));
 }
 
-async function loadRecord(root, url) {
+// 他人のUIDを調べる Vercel のAPI。Vercel上で開いたときは同じサイト内のAPIを使う
+const VERCEL_URL = 'https://website-create-seven.vercel.app';
+const API_URL = location.hostname.endsWith('vercel.app') ? '/api/hsr' : `${VERCEL_URL}/api/hsr`;
+
+async function loadRecord(root, url, fallbackMessage) {
     root.replaceChildren(el('p', null, '読み込み中...'));
     try {
         const res = await fetch(url, { cache: 'no-cache' });
-        if (!res.ok) throw new Error(res.status);
-        renderRecord(root, await res.json());
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) throw new Error(data.error ?? fallbackMessage);
+        renderRecord(root, data);
     } catch (e) {
-        root.replaceChildren(el('p', null, 'まだ戦績データがありません😢'));
+        // ネットワークエラーなどは英語のメッセージになるので、用意した文に置き換える
+        const message = e instanceof TypeError ? fallbackMessage : e.message;
+        root.replaceChildren(el('p', 'record-error', `${message}😢`));
         console.warn('戦績の読み込みに失敗:', e);
     }
 }
 
 document.addEventListener('DOMContentLoaded', () => {
     const root = document.getElementById('record');
-    if (root) loadRecord(root, 'data/hsr.json');
+    const input = document.getElementById('uidInput');
+    if (!root) return;
+
+    const showMine = () => loadRecord(root, 'data/hsr.json', 'まだ戦績データがありません');
+    const showUid = (uid) => {
+        uid = uid.trim();
+        if (!/^[6-9]\d{8,9}$/.test(uid)) {
+            root.replaceChildren(el('p', 'record-error', 'UIDは9〜10桁の数字で入力してください😢'));
+            return;
+        }
+        // URLに ?uid= を付けておくと、そのままリンクを共有できる
+        history.replaceState(null, '', `?uid=${uid}#戦績`);
+        loadRecord(root, `${API_URL}?uid=${uid}`, '戦績の取得に失敗しました');
+    };
+
+    document.getElementById('uidBtn').addEventListener('click', () => showUid(input.value));
+    input.addEventListener('keypress', (e) => { if (e.key === 'Enter') showUid(input.value); });
+    document.getElementById('uidMineBtn').addEventListener('click', () => {
+        input.value = '';
+        history.replaceState(null, '', location.pathname + '#戦績');
+        showMine();
+    });
+
+    const sharedUid = new URLSearchParams(location.search).get('uid');
+    if (sharedUid) {
+        input.value = sharedUid;
+        showUid(sharedUid);
+    } else {
+        showMine();
+    }
 });
