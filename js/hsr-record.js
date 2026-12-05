@@ -33,8 +33,13 @@ function renderRecord(root, d) {
     who.append(el('h2', null, d.nickname ?? '開拓者'));
     const meta = [d.level != null ? `開拓レベル ${d.level}` : null, `UID ${d.uid}`, d.region].filter(Boolean);
     who.append(el('p', 'record-meta', meta.join(' / ')));
+    if (d.signature) who.append(el('p', 'record-meta', `「${d.signature}」`));
     profile.append(who);
     root.append(profile);
+
+    if (d.source === 'showcase') {
+        root.append(el('p', 'record-note', 'HoYoLABの戦績が非公開のため、ゲーム内プロフィールの情報を表示しています'));
+    }
 
     // ▼ 数字のまとめ
     const stats = el('div', 'record-stats');
@@ -42,6 +47,7 @@ function renderRecord(root, d) {
         ['活動日数', d.stats.activeDays],
         ['解放キャラ', d.stats.characters],
         ['達成した実績', d.stats.achievements],
+        ['光円錐', d.stats.lightCones],
         ['宝箱', d.stats.chests],
         ['忘却の庭', d.stats.abyss],
     ];
@@ -54,7 +60,8 @@ function renderRecord(root, d) {
     root.append(stats);
 
     // ▼ キャラ一覧
-    root.append(el('h2', null, `キャラクター (${d.characters.length})`));
+    const charaTitle = d.source === 'showcase' ? 'サポートキャラ' : 'キャラクター';
+    root.append(el('h2', null, `${charaTitle} (${d.characters.length})`));
     const grid = el('div', 'record-grid');
     for (const c of d.characters) {
         const card = el('div', `record-chara rarity-${c.rarity}`);
@@ -70,7 +77,8 @@ function renderRecord(root, d) {
     root.append(grid);
 
     const updated = new Date(d.updatedAt).toLocaleString('ja-JP');
-    root.append(el('p', 'small-text record-updated', `最終更新: ${updated} (HoYoLABより自動取得)`));
+    const from = d.source === 'showcase' ? 'ゲーム内プロフィールより取得' : 'HoYoLABより自動取得';
+    root.append(el('p', 'small-text record-updated', `最終更新: ${updated} (${from})`));
 }
 
 // 他人のUIDを調べる Vercel のAPI。Vercel上で開いたときは同じサイト内のAPIを使う

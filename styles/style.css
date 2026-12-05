@@ -584,3 +584,13 @@ nav li a {
     padding: 10px;
     border-radius: 5px;
 }
+
+.record-note {
+    margin: 15px 0 0;
+    padding: 8px;
+    font-size: 13px;
+    color: #666;
+    background-color: #fff0f3;
+    border: 1px dashed pink;
+    border-radius: 5px;
+}
