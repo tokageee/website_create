@@ -6,9 +6,9 @@
   "region": "Asia Server",
   "headIcon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ecb8ad67a532e0d791f1fef1d52c2802.png",
   "stats": {
-    "activeDays": 945,
+    "activeDays": 946,
     "characters": 67,
-    "achievements": 825,
+    "achievements": 826,
     "chests": 1323,
     "abyss": "虚事、理を成す・4"
   },
@@ -909,5 +909,5 @@
       "lightCone": null
     }
   ],
-  "updatedAt": "2026-12-07T05:54:53.961Z"
+  "updatedAt": "2026-12-07T18:18:21.833Z"
 }
