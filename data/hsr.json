@@ -6,7 +6,7 @@
   "region": "Asia Server",
   "headIcon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ecb8ad67a532e0d791f1fef1d52c2802.png",
   "stats": {
-    "activeDays": 949,
+    "activeDays": 950,
     "characters": 67,
     "achievements": 826,
     "chests": 1323,
@@ -909,5 +909,5 @@
       "lightCone": null
     }
   ],
-  "updatedAt": "2026-12-10T21:54:05.251Z"
+  "updatedAt": "2026-12-11T13:24:27.244Z"
 }
