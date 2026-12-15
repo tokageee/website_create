@@ -6,11 +6,11 @@
   "region": "Asia Server",
   "headIcon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ecb8ad67a532e0d791f1fef1d52c2802.png",
   "stats": {
-    "activeDays": 952,
+    "activeDays": 954,
     "characters": 67,
     "achievements": 826,
     "chests": 1323,
-    "abyss": ""
+    "abyss": "漆黒の残響・その12"
   },
   "characters": [
     {
@@ -207,10 +207,10 @@
       "rank": 0,
       "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cd588bbe08baca8b793787a36e76302e.png",
       "lightCone": {
-        "name": "銀河シティへようこそ",
+        "name": "今日は好運",
         "level": 80,
-        "rank": 1,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4fcda005a458a2f69712f2567caf09c5.png"
+        "rank": 5,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6d380dbada12607ee06330f627399111.png"
       }
     },
     {
@@ -267,10 +267,10 @@
       "rank": 0,
       "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7382a178049ca251557d5f7472f74022.png",
       "lightCone": {
-        "name": "今日は好運",
+        "name": "銀河シティへようこそ",
         "level": 80,
-        "rank": 5,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6d380dbada12607ee06330f627399111.png"
+        "rank": 1,
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4fcda005a458a2f69712f2567caf09c5.png"
       }
     },
     {
@@ -909,5 +909,5 @@
       "lightCone": null
     }
   ],
-  "updatedAt": "2026-12-14T12:08:58.548Z"
+  "updatedAt": "2026-12-15T13:40:12.819Z"
 }
