@@ -4,10 +4,10 @@
   "nickname": "トカゲ",
   "level": 70,
   "region": "Asia Server",
-  "headIcon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ecb8ad67a532e0d791f1fef1d52c2802.png",
+  "headIcon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/59e1b4a101a4c4c8c3017e9afaea75ef.png",
   "stats": {
-    "activeDays": 961,
-    "characters": 67,
+    "activeDays": 962,
+    "characters": 68,
     "achievements": 827,
     "chests": 1323,
     "abyss": "漆黒の残響・その12"
@@ -20,12 +20,12 @@
       "element": "ice",
       "rarity": 5,
       "rank": 6,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f5cfffb3abbaa78dac1d0f9a398226ba.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/4b74eba2dbc9182276c6eddc2d4cea4c.png",
       "lightCone": {
         "name": "ピンク色の明日へ",
         "level": 80,
         "rank": 5,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c3f19332972e8e84873ae6dd38c00ee2.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/4ffd8088d250f34e4a06e54453546f21.png"
       }
     },
     {
@@ -35,12 +35,12 @@
       "element": "wind",
       "rarity": 5,
       "rank": 6,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fcaa1665d421ee95eea0497f28c2c65b.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/1710a751ceba3290f257235579477b33.png",
       "lightCone": {
         "name": "触れてはならぬ領域へ",
         "level": 80,
         "rank": 1,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/66a21b5d0c12d6aa44d645039ad1bf58.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/65ef0a7925049d3ed676c5c16867680f.png"
       }
     },
     {
@@ -50,7 +50,7 @@
       "element": "fire",
       "rarity": 5,
       "rank": 3,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/bea95abed493363f089484492e1f43ab.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/3d00d0e78a07ebccecfb7789d72a916d.png",
       "lightCone": null
     },
     {
@@ -60,12 +60,12 @@
       "element": "ice",
       "rarity": 5,
       "rank": 2,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e251cbaedd7380820fdf6e29f6d9cb0a.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/7a0ba2a7ae330895c3f3a59d20b485d8.png",
       "lightCone": {
         "name": "愛はいま永遠に",
         "level": 80,
         "rank": 1,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5474ae30645d6c1edbfe18647428d3b1.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/ec73c4f55817f4343e8c1c03f6f5c3b7.png"
       }
     },
     {
@@ -75,12 +75,12 @@
       "element": "imaginary",
       "rarity": 5,
       "rank": 2,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7d80986246f00f89f2a2407f5da4be04.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/bc03bee9fa5be6b1879fd7d8696a83ca.png",
       "lightCone": {
         "name": "陽光より輝くもの",
         "level": 80,
         "rank": 1,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/23e12d71d0f1c60956189af9292dae6c.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/c81703e97b918c62ca039bf16afaffc0.png"
       }
     },
     {
@@ -90,12 +90,12 @@
       "element": "wind",
       "rarity": 5,
       "rank": 2,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d9c53996cf478a5bbe994b76ac5ed222.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/16a29299cd2dd0b9c5dcd34da50f3a65.png",
       "lightCone": {
         "name": "着かない彼岸",
         "level": 80,
         "rank": 1,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b743e906ebb277c4090ef70238a461a9.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/37cca778fe5bde77524b372670dac3fa.png"
       }
     },
     {
@@ -105,12 +105,12 @@
       "element": "imaginary",
       "rarity": 5,
       "rank": 2,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f6c6166bee0dbb0c1ceb08e8e80c4f79.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/baaf1d88757ec72c4759284976d0800c.png",
       "lightCone": {
         "name": "初めてのクエストの前に",
         "level": 80,
         "rank": 5,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cef5f8c816943090a994c185d5594812.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/3a7dd550108dd0cbd9fcfc046cc67be3.png"
       }
     },
     {
@@ -120,12 +120,12 @@
       "element": "lightning",
       "rarity": 5,
       "rank": 1,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/478d0c98d516a5351ecd77fe47a4f143.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/5c03c53825787d21af22dcd1ad6df945.png",
       "lightCone": {
         "name": "在るがままの我",
         "level": 80,
         "rank": 1,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/77ffb88b99b5a879e7542468699e6a80.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/86372caa0ddd24067d435352ca9182c8.png"
       }
     },
     {
@@ -135,12 +135,12 @@
       "element": "imaginary",
       "rarity": 5,
       "rank": 1,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/24975cc631bf1f170fe6382d47324cc7.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/e1e8347dcbcd40bb93f7624179ac0159.png",
       "lightCone": {
         "name": "大地より天を目指して",
         "level": 80,
         "rank": 1,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2455da22fae7c6faaaf4ba5f7799d2ad.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/7efdc9103df0ad1b8a74b08e20d66fdd.png"
       }
     },
     {
@@ -150,12 +150,12 @@
       "element": "quantum",
       "rarity": 5,
       "rank": 1,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2ea8895c72a13a9c9869316f39adb82a.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/4db53032abce41b9c0e7e9057da42bc1.png",
       "lightCone": {
         "name": "ダンス！ダンス！ダンス！",
         "level": 80,
         "rank": 5,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/63d3022d3295bba7b7bd771954c33590.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/0d8e245de71d08aad3db1987ecdc52d1.png"
       }
     },
     {
@@ -165,12 +165,12 @@
       "element": "wind",
       "rarity": 5,
       "rank": 1,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1c8a30abb7eb57db444267f6ad67f8ae.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/41b1b22f71a24823da648ca440ec24e4.png",
       "lightCone": {
         "name": "驚魂の夜",
         "level": 80,
         "rank": 1,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/48ae83f36358f164ed55ad0e94e0d080.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/97fa182f578edcba861064f8a3f249b2.png"
       }
     },
     {
@@ -180,12 +180,12 @@
       "element": "quantum",
       "rarity": 5,
       "rank": 1,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f11f74d25e7c8dcc95d60f91007c2b47.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/5640c25da6f4b18190e08b4eb49b47b0.png",
       "lightCone": {
         "name": "ランドゥーの選択",
         "level": 70,
         "rank": 5,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/183815672d35a01b91736cd57f3b48ae.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/075e6c8d29e677fc9fcff38177508367.png"
       }
     },
     {
@@ -195,7 +195,7 @@
       "element": "quantum",
       "rarity": 5,
       "rank": 1,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1a61dcc9634f8d126bf74b8fcf66d9a7.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/54ed6632f3531634fcc2da5d468b3f8d.png",
       "lightCone": null
     },
     {
@@ -205,12 +205,12 @@
       "element": "quantum",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/cd588bbe08baca8b793787a36e76302e.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/e00cd9e8aca798745e6d4bb94cbb8297.png",
       "lightCone": {
         "name": "今日は好運",
         "level": 80,
         "rank": 5,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/6d380dbada12607ee06330f627399111.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/2c5c1ed83b2dbd33b6f85b9e7730c7d1.png"
       }
     },
     {
@@ -220,12 +220,12 @@
       "element": "wind",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2b8497b39c8e5f0e5a8ee56b30edfd81.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/2d13861c3cb9eb35d16fa3f0e5bb393c.png",
       "lightCone": {
         "name": "尽きぬ追憶",
         "level": 80,
         "rank": 5,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4e82be4e5e0ef40225bff7c049c716ff.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/3a4e80efd3f94f0c2a5a5cf19666a20d.png"
       }
     },
     {
@@ -235,12 +235,12 @@
       "element": "quantum",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9992dd2ff280e580fe05729d34279568.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/64a695c661dcaef15a819b0b0a4d8ddf.png",
       "lightCone": {
         "name": "はじめの「アッハ」が響く時",
         "level": 80,
         "rank": 1,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/51fdfae17038d54f46df6b6b15c4aa9c.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/9fed378484ca51d59c7d63d6fd212223.png"
       }
     },
     {
@@ -250,12 +250,12 @@
       "element": "fire",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1724dd482df509e8c57826ab6fda0cbd.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/81fea8f0a2e45b1116c588adfbf4765a.png",
       "lightCone": {
         "name": "終わりなき舞踏",
         "level": 80,
         "rank": 5,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1870f074f8adc33c5a7186295ad212ae.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/2bc543d530781227eb6906b11fd53e29.png"
       }
     },
     {
@@ -265,12 +265,12 @@
       "element": "imaginary",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7382a178049ca251557d5f7472f74022.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/6e8069c983014e8d26e7edaaa809afff.png",
       "lightCone": {
         "name": "銀河シティへようこそ",
         "level": 80,
         "rank": 1,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4fcda005a458a2f69712f2567caf09c5.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/0aee6b060452ff96a8f0797732da47ea.png"
       }
     },
     {
@@ -280,12 +280,12 @@
       "element": "lightning",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/34a893d990f0ddf4567d6fcd10777102.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/2f1b77b7806d288e86ceb9a9ead623e3.png",
       "lightCone": {
         "name": "悩んで笑って",
         "level": 80,
         "rank": 1,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f3799bc2e84015188d3c3ac74272ac1d.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/700752bfdbb11ef88500f9ad63b90a09.png"
       }
     },
     {
@@ -295,12 +295,12 @@
       "element": "ice",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/e4f4f43ce84bb003020fc10617ac0ad7.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/99760a7f414bbe5c9597e32003af0bd0.png",
       "lightCone": {
         "name": "タケタケ冒険記",
         "level": 80,
         "rank": 5,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4522fdc26c67d73f1a0b689e209c77e2.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/7ebc06553f6cf59f4deacdc7fa5bdcfa.png"
       }
     },
     {
@@ -310,12 +310,12 @@
       "element": "physical",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ce359035d4cdd393cf993f04b4941a5d.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/95a1d5c9e3e2ca63c5c1b8aa13ee6cd9.png",
       "lightCone": {
         "name": "タケタケ冒険記",
         "level": 60,
         "rank": 5,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/4522fdc26c67d73f1a0b689e209c77e2.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/7ebc06553f6cf59f4deacdc7fa5bdcfa.png"
       }
     },
     {
@@ -325,12 +325,12 @@
       "element": "physical",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2c9600b365645aa69b58d991fb3e31e4.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/8a6987dbd190450cd2960a0ed1b2bd44.png",
       "lightCone": {
         "name": "世界の名を以て",
         "level": 80,
         "rank": 1,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8ef39febd954c52a87c54ec944c82d9a.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/156a96786d325963167e41175b2a2e9f.png"
       }
     },
     {
@@ -340,12 +340,12 @@
       "element": "wind",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/003ee3bf807e38c3ca56ce456ed3f84f.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/9b0c87558993a47a31ad9d6766361bbe.png",
       "lightCone": {
         "name": "黄金の血で刻む時代",
         "level": 80,
         "rank": 1,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b568a7659490300b4aadbb5fabeb7869.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/395c4773e1fd7da6a680481bb90ee7cd.png"
       }
     },
     {
@@ -355,12 +355,12 @@
       "element": "physical",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/9ab391bfb1b971f5fc21ec279f69f776.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/07260c2adae76b512f5f3125a92c1b91.png",
       "lightCone": {
         "name": "海の歌は何がため",
         "level": 80,
         "rank": 1,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1e89ef467c0c0b1b5e65c14e9484d43e.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/5101cf9b8673073073bf1a6bb3eeabef.png"
       }
     },
     {
@@ -370,12 +370,12 @@
       "element": "wind",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ca21363b272d3e84f84acfce33f1ec63.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/5035738291698c708dbceefa14151d9f.png",
       "lightCone": {
         "name": "空の虹が消えぬように",
         "level": 80,
         "rank": 1,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/842029ecc5789f7cb4225593d5c72194.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/a0393f81a49023584a7b76d0b1785e91.png"
       }
     },
     {
@@ -385,12 +385,12 @@
       "element": "quantum",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b7dea9c2b8349691fa59112ce2d8afed.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/2fcbc471332eccd315bcf3885b28dcb7.png",
       "lightCone": {
         "name": "永訣よ美しくあれ",
         "level": 80,
         "rank": 1,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/1bfe56d6738d0394a91558c3af44d80e.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/727285b13caba62878c8613ad9307413.png"
       }
     },
     {
@@ -400,12 +400,12 @@
       "element": "quantum",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/34a81933a8e6db112e0bd9be178296d2.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/22da60296b5f861a541e0704a000690c.png",
       "lightCone": {
         "name": "だが戦争は終わらない",
         "level": 80,
         "rank": 1,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fc03addb94d59dd39413c7895f001022.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/f44e5fe581952fb73b4364206c7efd37.png"
       }
     },
     {
@@ -415,12 +415,12 @@
       "element": "ice",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/17c78c4edd1f00f496a52fb6ff02fa7c.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/2361e114f7d6785993293148108c1f72.png",
       "lightCone": {
         "name": "生命、焼滅すべし",
         "level": 80,
         "rank": 1,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/5561f54a1c3acbb520ce074525feac7c.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/491e31f27ebbffbfdef43f054b18c254.png"
       }
     },
     {
@@ -430,12 +430,12 @@
       "element": "quantum",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/0b74062e805f00b4a9f332de8fd69846.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/0cdcaf969199aa9ca41edbd998ac7c5a.png",
       "lightCone": {
         "name": "今日も平和な一日",
         "level": 80,
         "rank": 5,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fca14c5c208e0281d4c061ef4612cf76.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/75b02a8969acbea8604f25885c32aeb3.png"
       }
     },
     {
@@ -445,12 +445,12 @@
       "element": "lightning",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c071bbe4c455985e206fa702b6a56723.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/8131c33114e76319d268310cda128620.png",
       "lightCone": {
         "name": "流れ逝く岸を歩いて",
         "level": 80,
         "rank": 1,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d8174bc61c339e3283d6d313144cc2cf.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/c42b4dbe74a1aa6df9ac32bc4d811889.png"
       }
     },
     {
@@ -460,12 +460,12 @@
       "element": "imaginary",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2dd52809d3158e082b025f512c96201d.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/1b124610e5e6d5de488e5fa0e109dc5c.png",
       "lightCone": {
         "name": "泥の如き眠り",
         "level": 40,
         "rank": 1,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/449ccaee22afa2ddcf378af8a7b0b044.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/d27676e4efdedf9e2024ab34cf6ceda1.png"
       }
     },
     {
@@ -475,12 +475,12 @@
       "element": "imaginary",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/3ddfb3802833e9faabf198401273b521.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/2076f70e426a5c9c3daf03eb1633cfd5.png",
       "lightCone": {
         "name": "勝利の刹那",
         "level": 80,
         "rank": 2,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b8c3ce0b876e7acfa8e1f812a7f53240.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/eee7090eeadaa57032f85c055c25355b.png"
       }
     },
     {
@@ -495,7 +495,7 @@
         "name": "記憶の中の姿",
         "level": 70,
         "rank": 5,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/a5e7332dda11ca0972c6182d0f435159.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/29797dd5578bf3fac84c79fbd3d13466.png"
       }
     },
     {
@@ -505,7 +505,7 @@
       "element": "fire",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8f3cc41cc957b98d858a3a706205ac5e.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/2ec3e4a9826e09a8ef571b8d4ab50d6c.png",
       "lightCone": null
     },
     {
@@ -515,12 +515,12 @@
       "element": "fire",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/646d644dc226152a87aee24eb3b7fc17.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/fcefcf6cb54fb4cbd7cc4fc07270dcbd.png",
       "lightCone": {
         "name": "手術後の会話",
         "level": 70,
         "rank": 5,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/78376dc42d1103e6425afaa9a2506efc.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/81f04514132844d85b71efbf8b0386ef.png"
       }
     },
     {
@@ -530,12 +530,12 @@
       "element": "ice",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d97e43268e8f78589c7f58ba0a51f01d.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/2d2136b191c57e4e96662a1bf05fed84.png",
       "lightCone": {
         "name": "忍事録・音律狩猟",
         "level": 70,
         "rank": 5,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fd6b6db5f4458665a875f92194921b35.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/c1e1979e75d402adbd9dfb1ae710aa3a.png"
       }
     },
     {
@@ -545,12 +545,12 @@
       "element": "quantum",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/bbccf29264c7f97d1e9af0bc5d92856a.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/d3a5aa39a13aa931889cbbe4a68a0b96.png",
       "lightCone": {
         "name": "理想を焼く奈落で",
         "level": 80,
         "rank": 1,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fec1e1357ae243d7fa93fcd4ecd2742b.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/0d9bf902ee61b7cea15b9362487d9edf.png"
       }
     },
     {
@@ -560,12 +560,12 @@
       "element": "wind",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b5490082dd82024dc2194a8982f5e8e9.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/2f6a7fbbac1cc1d8d6c538068cf3d0c4.png",
       "lightCone": {
         "name": "報われぬ戴冠",
         "level": 80,
         "rank": 1,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b18a1bdea9a3f61ca5c7c5939f3cffe5.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/e8030710053af132b47c21663a6a4164.png"
       }
     },
     {
@@ -575,13 +575,23 @@
       "element": "lightning",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/eb1a84778a80b5481a1928603302983b.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/cba26ec135c61ba974532a63b692ca3d.png",
       "lightCone": {
         "name": "降りやまぬ雨",
         "level": 80,
         "rank": 1,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/74fca690cabfa4568c8b9a9712414698.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/90ee562a6fe7075e70e89dcae4073889.png"
       }
+    },
+    {
+      "id": 1515,
+      "name": "アストラ・ヤオ",
+      "level": 60,
+      "element": "quantum",
+      "rarity": 5,
+      "rank": 0,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/cbf0f6b27c4fd919f00244512c1c74f4.png",
+      "lightCone": null
     },
     {
       "id": 1209,
@@ -590,7 +600,7 @@
       "element": "ice",
       "rarity": 5,
       "rank": 1,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/019fb57ceba761c3a34f6dabd542b2e5.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/9b79d75e4528975472197a289790f871.png",
       "lightCone": null
     },
     {
@@ -600,7 +610,7 @@
       "element": "physical",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d4d3ce3555fd3faa30abcf4e5c383c83.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/4012d88141bc02cdfd74d3550c4595ca.png",
       "lightCone": null
     },
     {
@@ -610,12 +620,12 @@
       "element": "physical",
       "rarity": 5,
       "rank": 3,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/0b0445103936f4f6cc546f280197b9ab.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/c568132d761da13e19084265dd1b0e9a.png",
       "lightCone": {
         "name": "青空の下で",
         "level": 70,
         "rank": 4,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ba1af1e346db39462c965b77def96cf3.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/dcbe5742595793e1df62946d7cd1cd6a.png"
       }
     },
     {
@@ -625,7 +635,7 @@
       "element": "wind",
       "rarity": 5,
       "rank": 1,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f0f6008da9ec80e4214f0d18a913ef5a.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/e42dcb1dd498300e92095311979249d9.png",
       "lightCone": null
     },
     {
@@ -635,7 +645,7 @@
       "element": "ice",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/165c06362a549d8b358d15ca969c2232.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/f355c30e581a9eb957bcf04cd9173a78.png",
       "lightCone": null
     },
     {
@@ -645,7 +655,7 @@
       "element": "quantum",
       "rarity": 5,
       "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d70475613d6bebecc495518b5a9a37fd.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/fec0331a88218108f49f5a1410b47c3f.png",
       "lightCone": null
     },
     {
@@ -655,12 +665,12 @@
       "element": "fire",
       "rarity": 4,
       "rank": 6,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/b9056e673d5cb77d2ea5a9bd659c37d9.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/3406389541a87677a32c2789d0ceb97e.png",
       "lightCone": {
         "name": "何が真か",
         "level": 80,
         "rank": 5,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8ccf16af8ff1c0a12e2a58f71be3de2c.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/da579c359230093a521d7f2964dbc7fc.png"
       }
     },
     {
@@ -670,12 +680,12 @@
       "element": "ice",
       "rarity": 4,
       "rank": 6,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/911f83e903ff767d7fd03c2c1272c794.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/0f42e2adc6e5bbd4df957c2026777496.png",
       "lightCone": {
         "name": "天才たちの休息",
         "level": 70,
         "rank": 5,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8227ee547efa3bf425607d798bbcb343.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/6769c249daddfddba90956bfab1add61.png"
       }
     },
     {
@@ -685,7 +695,7 @@
       "element": "ice",
       "rarity": 4,
       "rank": 6,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/84905d87444d6ff4eb55e03b61817f24.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/096a87b2f5a5f1245655c5699a910696.png",
       "lightCone": null
     },
     {
@@ -695,12 +705,12 @@
       "element": "lightning",
       "rarity": 4,
       "rank": 6,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/aa18ef1f9aa3de9cfd6e2e54ff19a095.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/27351a765a6c034c1149fa48f5b83035.png",
       "lightCone": {
         "name": "美しき華よ今咲かん",
         "level": 70,
         "rank": 5,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fbcb887af4139765e136263270173258.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/154bbc093520d0f37bb9e272711d4543.png"
       }
     },
     {
@@ -710,7 +720,7 @@
       "element": "quantum",
       "rarity": 4,
       "rank": 6,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2efc0db0be97c359b0b0d23d949766f9.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/02381e5b5009560719353553a5c4d848.png",
       "lightCone": null
     },
     {
@@ -720,7 +730,7 @@
       "element": "physical",
       "rarity": 4,
       "rank": 6,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ad6046b107fae4fa04f7f24a45d89b99.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/8db654490a876975464b45cc3f157513.png",
       "lightCone": null
     },
     {
@@ -730,12 +740,12 @@
       "element": "quantum",
       "rarity": 4,
       "rank": 6,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7ad5b7132372e1524a28e054a1eb1924.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/a80afe5e2672f833f39450715c9780bf.png",
       "lightCone": {
         "name": "絶え間ない演算",
         "level": 70,
         "rank": 5,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/743c846bb03d4c7ebf70f79941e3b5cb.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/a1ce77a378f4af683c5d4061567cdb6d.png"
       }
     },
     {
@@ -745,12 +755,12 @@
       "element": "physical",
       "rarity": 4,
       "rank": 6,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/f5ee8fdeb5ff12212ea55296cb185fbf.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/560c93dfbc3c1bc4947d1faa5130524c.png",
       "lightCone": {
         "name": "等価交換",
         "level": 30,
         "rank": 2,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7217a5edd56e25c4eadaa202f727c31c.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/042d5ab200fc212010617cf4f6eb54c0.png"
       }
     },
     {
@@ -760,12 +770,12 @@
       "element": "wind",
       "rarity": 4,
       "rank": 6,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d8e58f3478e9dc270ec1c736b7654936.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/6c9e8bb67ead75ff5bd0dc34d14003c6.png",
       "lightCone": {
         "name": "離弦",
         "level": 1,
         "rank": 1,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/c0a4b824b3b3ee17985210cbb9a4a52a.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/62eb8ca6bd0f7a4915ce90ea2b0dd628.png"
       }
     },
     {
@@ -775,7 +785,7 @@
       "element": "imaginary",
       "rarity": 4,
       "rank": 6,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/546aebfc360499f178c3be1a8399906f.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/1df4c08778f71cd88445344f8c9047ac.png",
       "lightCone": null
     },
     {
@@ -785,7 +795,7 @@
       "element": "ice",
       "rarity": 4,
       "rank": 6,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2261a8417390805c71298081e13710c4.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/1d62958ad0a35601657561fc63b54817.png",
       "lightCone": null
     },
     {
@@ -795,7 +805,7 @@
       "element": "lightning",
       "rarity": 4,
       "rank": 6,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/afb5bd6ca1c467bea7ff8196f2b9a1b5.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/92ce5e564144b9ad53642c85439a27ad.png",
       "lightCone": null
     },
     {
@@ -805,7 +815,7 @@
       "element": "quantum",
       "rarity": 4,
       "rank": 6,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/fbb4031c686dba9af5439c161971ba65.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/d7cf236e115159c84e5530126ac7aa5e.png",
       "lightCone": null
     },
     {
@@ -815,7 +825,7 @@
       "element": "fire",
       "rarity": 4,
       "rank": 6,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/2666e6b66694bd6b5e066b3bb5894ded.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/90d44da298a9831573d05a674214ded1.png",
       "lightCone": null
     },
     {
@@ -825,7 +835,7 @@
       "element": "physical",
       "rarity": 4,
       "rank": 6,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/0544a8740e3a4c8d41020b61d2169dec.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/c8f325a4525c49f023d2b884d809e010.png",
       "lightCone": null
     },
     {
@@ -835,7 +845,7 @@
       "element": "fire",
       "rarity": 4,
       "rank": 6,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/8dd97aebd3840265e72ec3606f5cf26f.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/13186c15ee77bf3528c2c508063f9285.png",
       "lightCone": null
     },
     {
@@ -845,7 +855,7 @@
       "element": "wind",
       "rarity": 4,
       "rank": 6,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d882f3ddd6679fe66035379172359c83.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/ec88125872067925347ef7d43812cb83.png",
       "lightCone": null
     },
     {
@@ -855,12 +865,12 @@
       "element": "lightning",
       "rarity": 4,
       "rank": 6,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/d703e134b6847325ef60a04deed4c732.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/89f13abada072b0ee76871ff1d70533a.png",
       "lightCone": {
         "name": "アーカイブ",
         "level": 1,
         "rank": 1,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ac37d2be3325aae814e8260ff08d831a.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/667dea169bf9e6bb6d91fb73901360c8.png"
       }
     },
     {
@@ -870,7 +880,7 @@
       "element": "fire",
       "rarity": 4,
       "rank": 6,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/7e043e000cc3fc42316552232123d7f8.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/f30f8bacd2b922d897a055edca9fa8df.png",
       "lightCone": null
     },
     {
@@ -880,7 +890,7 @@
       "element": "lightning",
       "rarity": 4,
       "rank": 6,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/0ba8ce660f8e653e02cacb67f3114aea.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/afc8e2855c0416eec742e7bb3fbf9451.png",
       "lightCone": null
     },
     {
@@ -895,7 +905,7 @@
         "name": "新天地",
         "level": 1,
         "rank": 1,
-        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/58cb98807a6159d073a08a00e1db5274.png"
+        "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/22122f077f931f33cd3cc19cfd0eddda.png"
       }
     },
     {
@@ -905,9 +915,9 @@
       "element": "physical",
       "rarity": 4,
       "rank": 5,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_ubd4re/ecd84969ffe5cb19ae71a715b1f5618c.png",
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/578efa54cea3f026ff1017c8a9a5f937.png",
       "lightCone": null
     }
   ],
-  "updatedAt": "2026-12-22T18:40:57.261Z"
+  "updatedAt": "2026-12-23T04:35:48.349Z"
 }
