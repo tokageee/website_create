@@ -6,11 +6,11 @@
   "region": "Asia Server",
   "headIcon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/59e1b4a101a4c4c8c3017e9afaea75ef.png",
   "stats": {
-    "activeDays": 965,
+    "activeDays": 966,
     "characters": 68,
     "achievements": 827,
     "chests": 1323,
-    "abyss": "漆黒の残響・その12"
+    "abyss": ""
   },
   "characters": [
     {
@@ -919,5 +919,5 @@
       "lightCone": null
     }
   ],
-  "updatedAt": "2026-12-27T12:34:47.410Z"
+  "updatedAt": "2026-12-27T21:50:14.164Z"
 }
