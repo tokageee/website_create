@@ -6,11 +6,11 @@
   "region": "Asia Server",
   "headIcon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/59e1b4a101a4c4c8c3017e9afaea75ef.png",
   "stats": {
-    "activeDays": 966,
+    "activeDays": 967,
     "characters": 68,
     "achievements": 827,
     "chests": 1323,
-    "abyss": ""
+    "abyss": "兵鋒仙客・難易度04"
   },
   "characters": [
     {
@@ -919,5 +919,5 @@
       "lightCone": null
     }
   ],
-  "updatedAt": "2026-12-28T15:27:14.597Z"
+  "updatedAt": "2026-12-29T01:26:50.880Z"
 }
