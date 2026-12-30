@@ -8,8 +8,8 @@
   "stats": {
     "activeDays": 969,
     "characters": 68,
-    "achievements": 835,
-    "chests": 1323,
+    "achievements": 839,
+    "chests": 1324,
     "abyss": "兵鋒仙客・難易度04"
   },
   "characters": [
@@ -629,6 +629,16 @@
       }
     },
     {
+      "id": 1102,
+      "name": "ゼーレ",
+      "level": 20,
+      "element": "quantum",
+      "rarity": 5,
+      "rank": 1,
+      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/fec0331a88218108f49f5a1410b47c3f.png",
+      "lightCone": null
+    },
+    {
       "id": 1101,
       "name": "ブローニャ",
       "level": 20,
@@ -646,16 +656,6 @@
       "rarity": 5,
       "rank": 0,
       "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/f355c30e581a9eb957bcf04cd9173a78.png",
-      "lightCone": null
-    },
-    {
-      "id": 1102,
-      "name": "ゼーレ",
-      "level": 20,
-      "element": "quantum",
-      "rarity": 5,
-      "rank": 0,
-      "icon": "https://act-webstatic.hoyoverse.com/darkmatter/hkrpg/prod_gf_cn/item_icon_u077te/fec0331a88218108f49f5a1410b47c3f.png",
       "lightCone": null
     },
     {
@@ -919,5 +919,5 @@
       "lightCone": null
     }
   ],
-  "updatedAt": "2026-12-30T13:35:20.472Z"
+  "updatedAt": "2026-12-30T23:38:35.163Z"
 }
